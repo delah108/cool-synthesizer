@@ -15,8 +15,8 @@ Components:
 
 Photon 2 (PHN2)
 Neodymium Magnet Speaker (CVS-2308)
-Potentiometer
-Button
+10k Potentiometer 103K
+Push Button Switch 12mm square
 
 
 
